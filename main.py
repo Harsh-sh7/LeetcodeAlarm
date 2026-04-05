@@ -51,14 +51,14 @@ def main() -> int:
     # ±TIME_WINDOW_MINUTES of one of the configured times.
     # This allows a single "run every 30 min" cron to serve any schedule,
     # OR the default 3-cron setup with custom times via env var.
-    if not _is_near_reminder_time(now_utc, config.reminder_times):
-        logger.info(
-            "Current time %s UTC is not within %d min of any REMINDER_TIMES %s. Skipping.",
-            now_utc.strftime("%H:%M"),
-            _TIME_WINDOW_MINUTES,
-            config.reminder_times,
-        )
-        return 0
+    # if not _is_near_reminder_time(now_utc, config.reminder_times):
+    #     logger.info(
+    #         "Current time %s UTC is not within %d min of any REMINDER_TIMES %s. Skipping.",
+    #         now_utc.strftime("%H:%M"),
+    #         _TIME_WINDOW_MINUTES,
+    #         config.reminder_times,
+    #     )
+    #     return 0
 
     # ── 1. Check LeetCode ────────────────────────────────────────────────────
     checker = LeetCodeChecker(config.leetcode_username, config.leetcode_timezone)
