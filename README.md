@@ -58,8 +58,7 @@ Add the following secrets:
 
 | Secret | Required | Description |
 |---|---|---|
-| `
-` | ✅ | Your LeetCode username |
+| `LEETCODE_USERNAME` | ✅ | Your LeetCode username |
 | `TWILIO_ACCOUNT_SID` | ✅ | From Twilio Console |
 | `TWILIO_AUTH_TOKEN` | ✅ | From Twilio Console |
 | `TWILIO_FROM_NUMBER` | ✅ | Your Twilio number in E.164 format, e.g. `+12015551234` |
@@ -115,8 +114,8 @@ Set the `REMINDER_MESSAGE` secret to any text you like. For voice calls, the tex
 
 ```bash
 # Clone your fork
-git clone https://github.com/your-username/leetcode-streak-reminder
-cd leetcode-streak-reminder
+git clone https://github.com/dotenv-live/LeetcodeAlarmer.git
+cd LeetcodeAlarmer
 
 # Install dependencies
 pip install -r requirements.txt
