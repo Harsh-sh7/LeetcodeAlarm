@@ -22,9 +22,9 @@ name: LeetCode Streak Reminder
 
 on:
   schedule:
-    - cron: "0 21 * * *"    # 21:00 UTC — 9:00 PM GMT  (default)
-    - cron: "0 23 * * *"    # 23:00 UTC — 11:00 PM GMT (default)
-    - cron: "30 23 * * *"   # 23:30 UTC — 11:30 PM GMT (default)
+    - cron: "0 15 * * *"    # 21:00 UTC — 9:00 PM GMT  (default)
+    - cron: "30 16 * * *"    # 23:00 UTC — 11:00 PM GMT (default)
+    - cron: "0 17 * * *"   # 23:30 UTC — 11:30 PM GMT (default)
 
   # Manual trigger from Actions tab — great for testing
   workflow_dispatch:
